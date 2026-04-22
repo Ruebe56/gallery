@@ -1,0 +1,11 @@
+{
+  "name": "iqbalmedia-gallery",
+  "version": "1.0.0",
+  "scripts": {
+    "watch": "tailwindcss -i ./css/input.css -o ./css/app.css --watch",
+    "build": "tailwindcss -i ./css/input.css -o ./css/app.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
